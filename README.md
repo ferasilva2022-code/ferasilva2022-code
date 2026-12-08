@@ -23,10 +23,6 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 <br>
@@ -37,9 +33,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Portugu%C3%AAs-Nativo-2E7D32?style=for-the-badge" alt="Português" />
-  <img src="https://img.shields.io/badge/Ingl%C3%AAs-Intermedi%C3%A1rio-1565C0?style=for-the-badge" alt="Inglês" />
-  <img src="https://img.shields.io/badge/Franc%C3%AAs-B%C3%A1sico-6A3FA0?style=for-the-badge" alt="Francês" />
+  <img src="https://img.shields.io/badge/Portugu%C3%AAs-Nativo-2E7D32?style=for-the-badge" alt="Português" /> <br>
+  <img src="https://img.shields.io/badge/Ingl%C3%AAs-Intermedi%C3%A1rio-1565C0?style=for-the-badge" alt="Inglês" /> <br>
+  <img src="https://img.shields.io/badge/Franc%C3%AAs-B%C3%A1sico-6A3FA0?style=for-the-badge" alt="Francês" /> <br>
   <img src="https://img.shields.io/badge/Espanhol-B%C3%A1sico-C62828?style=for-the-badge" alt="Espanhol" />
 </p>
 
@@ -51,28 +47,10 @@
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ferasilva2022-code&show_icons=true&count_private=true&hide_border=false&bg_color=ECE3F7&title_color=6B3A96&text_color=2B2440&icon_color=8F5BC9&border_color=1A1614&border_radius=14" alt="stats" />
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ferasilva2022-code&hide_border=false&background=ECE3F7&border=1A1614&stroke=1A1614&ring=8F5BC9&fire=8F5BC9&currStreakNum=2B2440&sideNums=2B2440&currStreakLabel=6B3A96&sideLabels=2B2440&dates=8A7AA6" alt="streak" />
 </p>
 
-<details align="center">
-  <summary>🎲 Ver meus troféus</summary>
-  <br>
-  <img src="https://github-profile-trophy.vercel.app/?username=ferasilva2022-code&theme=dracula&no-frame=true&column=7&margin-w=8&margin-h=8" alt="trophies" />
-</details>
-
 <br>
-
-<!-- ============ COBRINHA DOS COMMITS ============ -->
-<!--
-  A cobrinha só aparece DEPOIS que a Action (snake.yml) rodar pela primeira vez.
-  Quando o branch "output" existir, apague estas duas linhas de comentário (<!-- e -->)
-  para a imagem aparecer:
-
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/ferasilva2022-code/ferasilva2022-code/output/github-contribution-grid-snake.svg" alt="snake" />
-  </p>
--->
 
 <!-- ============ CONTATO ============ -->
 <p align="center">
