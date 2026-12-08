@@ -67,7 +67,7 @@ const fernanda = {
 <table>
   <tr>
     <td width="110" align="center" valign="middle">
-      <a href="https://nextcomm.com.br" target="_blank"><img src="./nextcomm.png" width="64" alt="Nextcomm" /></a>
+      <a href="https://nextcomm.com.br" target="_blank"><img src="./nextcomm.jpg" width="64" alt="Nextcomm" /></a>
     </td>
     <td valign="middle">
       <b>Estágio em Desenvolvimento de Software</b><br>
