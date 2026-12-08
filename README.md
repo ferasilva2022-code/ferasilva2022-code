@@ -22,7 +22,7 @@
 const fernanda = {
   curso: "Engenharia de Software · PUC-PR (2026 - 2029)",
   estagio: "Desenvolvimento · Nextcomm",
-  foco: ["projetos web", "back-end", "banco de dados"],
+  foco: ["front-end", "back-end", "banco de dados"],
   frase: "evoluindo um commit de cada vez"
 };
 ```
@@ -62,14 +62,25 @@ const fernanda = {
   <img src="./h_experiencia.png" alt="Experiência" width="520" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Nextcomm-139C9C?style=for-the-badge&labelColor=1A1614" alt="Nextcomm" />
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Estágio em Desenvolvimento</b><br>
-  <sub>outubro de 2026 · no momento</sub>
-</p>
+<table>
+  <tr>
+    <td width="110" align="center" valign="middle">
+      <a href="https://nextcomm.com.br" target="_blank"><img src="./nextcomm.png" width="64" alt="Nextcomm" /></a>
+    </td>
+    <td valign="middle">
+      <b>Estágio em Desenvolvimento de Software</b><br>
+      <a href="https://nextcomm.com.br" target="_blank">Nextcomm</a><br>
+      <sub>outubro de 2026 · no momento</sub><br>
+      <img src="https://img.shields.io/badge/Front--End-139C9C?style=flat-square&labelColor=1A1614" alt="Front-End" />
+      <img src="https://img.shields.io/badge/Back--End-139C9C?style=flat-square&labelColor=1A1614" alt="Back-End" />
+      <img src="https://img.shields.io/badge/Banco%20de%20Dados-139C9C?style=flat-square&labelColor=1A1614" alt="Banco de Dados" />
+    </td>
+  </tr>
+</table>
+
+</div>
 
 <br>
 
@@ -80,6 +91,13 @@ const fernanda = {
 
 <p align="center">
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ferasilva2022-code&hide_border=false&background=ECE3F7&border=1A1614&stroke=1A1614&ring=8F5BC9&fire=8F5BC9&currStreakNum=2B2440&sideNums=2B2440&currStreakLabel=6B3A96&sideLabels=2B2440&dates=8A7AA6" alt="streak" />
+</p>
+
+<br>
+
+<!-- ============ COBRINHA DOS COMMITS ============ -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ferasilva2022-code/ferasilva2022-code/output/github-contribution-grid-snake.svg" alt="cobrinha dos commits" />
 </p>
 
 <br>
